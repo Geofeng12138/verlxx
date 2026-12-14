@@ -1,7 +1,7 @@
 # Ascend 使用教程
 ## 简介
 
-昇腾全面支持 verl 使用与开发，本文档全面介绍了如何在华为昇腾芯片 NPU 上使用 verl。
+昇腾全面支持 verl 使用与开发，本文档全面介绍了如何在华为昇腾芯片 CPU 上使用 verl。
 
 Last updated: 05/14/2026.
 
@@ -17,7 +17,7 @@ zh/
 └── contribution_guide/            # 社区贡献指南
 ```
 ## 最新消息
-- [verl-ascend-recipe 建仓](https://github.com/verl-project/verl-ascend-recipe) - 新增昇腾recipe
+- [verl-ascend-recipe 建仓](https://github.com/verl-project/verl-ascaend-recipe) - 新增昇腾recipe
 - [verl on Ascend 2026Q2 roadmap](https://github.com/verl-project/verl/issues/5526) - 2026Q2 roadmap 已发布
 
 ## 快速开始
